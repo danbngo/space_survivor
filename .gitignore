@@ -1,0 +1,13 @@
+# Release/build artifacts
+/dist/
+/build/
+/*.spec
+
+# Runtime logs and local saves
+dungeon_crawler_error_log.txt
+/saves/
+/savegame.json
+
+# Python cache/test artifacts
+__pycache__/
+.pytest_cache/
